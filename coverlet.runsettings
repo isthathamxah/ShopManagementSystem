@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RunSettings>
+  <DataCollectionRunSettings>
+    <DataCollectors>
+      <DataCollector friendlyName="XPlat code coverage" uri="datacollector://Microsoft/CodeCoverage/2.0" assemblyQualifiedName="Microsoft.CodeCoverage.CoreLib.Collectors.DotNetCodeCoverageCollector, Microsoft.CodeCoverage.CoreLib">
+        <Configuration>
+          <Format>cobertura</Format>
+          <Exclude>
+            <ModulePaths>
+              <Exclude>.*Tests\.dll$</Exclude>
+              <Exclude>.*TestAdapter\.dll$</Exclude>
+              <Exclude>.*nunit.*</Exclude>
+              <Exclude>.*Appium.*</Exclude>
+              <Exclude>.*FlaUI.*</Exclude>
+            </ModulePaths>
+            <Attributes>
+              <Exclude>System.Diagnostics.CodeAnalysis.ExcludeFromCodeCoverageAttribute</Exclude>
+              <Exclude>System.CodeDom.Compiler.GeneratedCodeAttribute</Exclude>
+              <Exclude>System.Diagnostics.DebuggerNonUserCodeAttribute</Exclude>
+            </Attributes>
+            <Sources>
+              <Exclude>.*\.Designer\.cs$</Exclude>
+              <Exclude>.*\.g\.cs$</Exclude>
+              <Exclude>.*\.g\.i\.cs$</Exclude>
+            </Sources>
+          </Exclude>
+          <Include>
+            <ModulePaths>
+              <Include>.*ShopManagementSystem.*</Include>
+            </ModulePaths>
+          </Include>
+        </Configuration>
+      </DataCollector>
+    </DataCollectors>
+  </DataCollectionRunSettings>
+</RunSettings>

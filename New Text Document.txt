@@ -1,0 +1,9 @@
+@echo off
+echo ==========================================
+echo  Shop Management System Coverage Report
+echo ==========================================
+
+REM Run the PowerShell script to generate the coverage report
+powershell -ExecutionPolicy Bypass -File "generate-coverage.ps1" -OpenReport
+
+pause
